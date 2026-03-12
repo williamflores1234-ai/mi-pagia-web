@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shirt Studio | Urban Style</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <h1>SHIRT STUDIO</h1>
+        <nav>
+            <a href="#coleccion">Colección</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="nosotros" class="hero">
+            <h2>Viste el Futuro</h2>
+            <p>No solo vendemos camisas, diseñamos identidad. Algodón premium, cortes modernos y durabilidad extrema para el ritmo de la ciudad.</p>
+        </section>
+
+        <section class="cards-container">
+            <div class="card">
+                <h3>Calidad Premium</h3>
+                <p>Nuestras telas están seleccionadas para resistir el paso del tiempo sin perder el color ni la forma. Calidad que se siente al tacto.</p>
+            </div>
+            <div class="card">
+                <h3>Envío Global</h3>
+                <p>Llegamos a cualquier parte del mundo. Tu estilo no tiene fronteras, y nuestro sistema de logística tampoco.</p>
+            </div>
+        </section>
+
+        <h2 id="coleccion" style="margin-top: 40px;">Nueva Colección</h2>
+        <section class="productos-container">
+            <div class="card-producto" onclick="mostrar('Camisa Oversize Negra: Disponible')">
+                <img src="./camisa 1.jpg"alt="Camisa 1">
+                <div class="info">
+                    <h3>Oversize Black</h3>
+                    <p>Corte holgado, 100% algodón.</p>
+                    <button class="btn-comprar">Agregar al carrito</button>
+                </div>
+            </div>
+
+            <div class="card-producto" onclick="mostrar('Camisa Oxford Blue: Disponible')">
+                <img src="./camisa 2.jpg" alt="Camisa 2">
+                <div class="info">
+                    <h3>Oxford Blue</h3>
+                    <p>Elegancia casual para el diario.</p>
+                    <button class="btn-comprar">Agregar al carrito</button>
+                </div>
+            </div>
+
+            <div class="card-producto" onclick="mostrar('Camisa Urban White: Disponible')">
+                <img src="./camisa 3.jpg" alt="Camisa 3">
+                <div class="info">
+                    <h3>Urban White</h3>
+                    <p>El básico que nunca falla.</p>
+                    <button class="btn-comprar">Agregar al carrito</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <h4>Ponte en Contacto</h4>
+            <form class="contact-form">
+                <label>Nombre: Willian Alfredo Flores Hernandez.</label>
+                <input type="text" placeholder="Tu nombre">
+                <label>Email: s3jkje3iodhu4@gmail.com</label>
+                <input type="email" placeholder="email@ejemplo.com">
+                <button type="submit" class="

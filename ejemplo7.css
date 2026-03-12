@@ -1,0 +1,27 @@
+.galeria{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.tem img{
+    width: 200px;
+    height: 150px;
+    object-fit: cover;//*matiene la proporcione de la imagen/
+    border-radius: 8px; 
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px rgba(red, green, blue, alpha);
+
+}
+
+figcaption{
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    color: darkgreen;
+    font-family: fantasy;
+}
+
+.tem img:hover{transform: scale(1.05);/efecto zoom/
+}

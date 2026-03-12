@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es" >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale= 1.0" >
+    <title>tres tipos de letras</title>
+     <style>
+      h1{color: rgb(202, 216, 13);}
+      h2{color: rgb(255, 127, 7);}
+      h3{color: rgb(0, 0, 255);}
+     </style>
+</head>
+<body>
+    <h1>william</h1>
+    <h2>flores</h2>
+    <h3>hernandez</h3>
+
+</body>
+</html>ñ    <Q>1</Q>

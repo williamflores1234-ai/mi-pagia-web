@@ -1,0 +1,67 @@
+body{
+    font-family: Arial;
+    margin:0;
+    background-color:#ffcc80;
+}
+
+/* Encabezado */
+header{
+    background-color:#e65100;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* Título */
+.titulo{
+    margin:0;
+}
+
+/* Secciones */
+.seccion{
+    background-color:white;
+    margin:20px;
+    padding:20px;
+    border-radius:12px;
+}
+
+/* Contenedor jugadores */
+.imagenes{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+/* Tarjetas */
+.tarjeta{
+    background:#fff3e0;
+    padding:10px;
+    border-radius:10px;
+    text-align:center;
+    width:220px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.3);
+    transition:transform 0.3s;
+}
+
+/* Hover tarjeta */
+.tarjeta:hover{
+    transform:scale(1.05);
+}
+
+/* Imágenes */
+.foto{
+    width:200px;
+    height:200px;
+    border-radius:10px;
+}
+
+/* Listas */
+ol{
+    color:#e65100;
+    font-weight:bold;
+}
+
+ul{
+    color:#444;
+}
